@@ -1,6 +1,9 @@
 import AboutSection from "@/components/home/AboutSection";
 import Categories from "@/components/home/Categories";
 import HeroSection from "@/components/home/HeroSection";
+import HowShoppingWorks from "@/components/home/HowShoppingWorks";
+import QualitySection from "@/components/home/QualitySection";
+import TestimonialSlider from "@/components/home/TestimonialSlider";
 import React from "react";
 
 const Home = () => {
@@ -9,6 +12,9 @@ const Home = () => {
       <HeroSection />
       <AboutSection />
       <Categories />
+      <HowShoppingWorks />
+      <QualitySection />
+      <TestimonialSlider />
     </div>
   );
 };
