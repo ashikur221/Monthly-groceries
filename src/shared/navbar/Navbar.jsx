@@ -29,10 +29,14 @@ const Navbar = () => {
   return (
     <>
       <header
-        className={`w-full sticky top-0 z-50 px-16 sm:section-padding-x py-4 lg:py-6 flex justify-between items-center transition-all duration-500 ${scrolled
-          ? "backdrop-blur-lg bg-white/40 border-b border-white/30 shadow-[0_0_20px_rgba(29,79,214,0.3)]"
-          : "bg-transparent"
-          }`}
+        className={`w-full fixed top-0 z-50 px-4 sm:px-8 lg:px-16 py-4 lg:py-3 flex justify-between items-center transition-all duration-500 ${
+          // Always solid background on mobile, scroll effect only on desktop
+          window.innerWidth < 1024 
+            ? "bg-white border-b border-gray-200 shadow-sm"
+            : scrolled
+            ? "backdrop-blur-lg bg-white/95 border-b border-gray-200 shadow-lg"
+            : "bg-transparent"
+        }`}
       >
         {/* Logo */}
         <Link to={`/`} className="z-60">
@@ -50,9 +54,12 @@ const Navbar = () => {
               key={index}
               to={item.path}
               className={({ isActive }) =>
-                `text-base xl:text-lg font-medium transition-colors duration-300 ${isActive
-                  ? "text-primaryColor"
-                  : "text-black hover:text-primaryColor"
+                `text-base xl:text-lg font-medium transition-colors duration-300 ${
+                  isActive
+                    ? "text-primaryColor"
+                    : scrolled 
+                    ? "text-gray-700 hover:text-primaryColor" 
+                    : "text-black hover:text-primaryColor"
                 }`
               }
             >
@@ -67,7 +74,11 @@ const Navbar = () => {
             {navIcons.map((item, index) => (
               <span
                 key={index}
-                className="w-10 h-10 xl:w-[42px] xl:h-[42px] border border-secondaryColor rounded-full flex justify-center items-center hover:bg-primaryColor hover:text-white transition-all duration-300 cursor-pointer"
+                className={`w-10 h-10 xl:w-[42px] xl:h-[42px] border rounded-full flex justify-center items-center text-black hover:bg-primaryColor hover:text-white transition-all duration-300 cursor-pointer ${
+                  scrolled 
+                    ? "border-secondaryColor text-gray-700" 
+                    : "border-black/30 text-black "
+                }`}
               >
                 <item.labal className="text-sm xl:text-base" />
               </span>
@@ -84,28 +95,32 @@ const Navbar = () => {
           onClick={toggleMobileMenu}
         >
           <span
-            className={`w-6 h-0.5 bg-black transition-all duration-300 ${isMobileMenuOpen ? "rotate-45 translate-y-1" : "-translate-y-1"
-              }`}
+            className={`w-6 h-0.5 bg-black transition-all duration-300 ${
+              isMobileMenuOpen ? "rotate-45 translate-y-1" : "-translate-y-1"
+            }`}
           ></span>
           <span
-            className={`w-6 h-0.5 bg-black transition-all duration-300 ${isMobileMenuOpen ? "opacity-0" : "opacity-100"
-              }`}
+            className={`w-6 h-0.5 bg-black transition-all duration-300 ${
+              isMobileMenuOpen ? "opacity-0" : "opacity-100"
+            }`}
           ></span>
           <span
-            className={`w-6 h-0.5 bg-black transition-all duration-300 ${isMobileMenuOpen ? "-rotate-45 -translate-y-1" : "translate-y-1"
-              }`}
+            className={`w-6 h-0.5 bg-black transition-all duration-300 ${
+              isMobileMenuOpen ? "-rotate-45 -translate-y-1" : "translate-y-1"
+            }`}
           ></span>
         </button>
 
         {/* Mobile Menu Overlay */}
         <div
-          className={`lg:hidden fixed inset-0 bg-white/95 backdrop-blur-lg z-50 transition-all duration-500 ${isMobileMenuOpen
-            ? "opacity-100 pointer-events-auto"
-            : "opacity-0 pointer-events-none"
-            }`}
+          className={`lg:hidden fixed inset-0 bg-white z-50 transition-all duration-500 ${
+            isMobileMenuOpen
+              ? "opacity-100 pointer-events-auto"
+              : "opacity-0 pointer-events-none"
+          }`}
         >
           {/* Mobile Menu Content */}
-          <div className="flex flex-col items-center justify-center h-full gap-12">
+          <div className="flex flex-col items-center justify-center h-full gap-12 pt-20">
             {/* Mobile Nav Links */}
             <nav className="flex flex-col items-center gap-8">
               {navLinks?.map((item, index) => (
@@ -114,9 +129,10 @@ const Navbar = () => {
                   to={item.path}
                   onClick={() => setIsMobileMenuOpen(false)}
                   className={({ isActive }) =>
-                    `text-2xl font-medium transition-colors duration-300 ${isActive
-                      ? "text-primaryColor"
-                      : "text-black hover:text-primaryColor"
+                    `text-2xl font-medium transition-colors duration-300 ${
+                      isActive
+                        ? "text-primaryColor"
+                        : "text-black hover:text-primaryColor"
                     }`
                   }
                 >
@@ -147,13 +163,16 @@ const Navbar = () => {
 
           {/* Close Button */}
           {/* <button
-            className="absolute top-6 right-4 text-2xl p-2"
+            className="absolute top-6 right-6 text-2xl p-2 z-70 text-black"
             onClick={toggleMobileMenu}
           >
             ✕
           </button> */}
         </div>
       </header>
+      
+      {/* Add padding to the top of the page content to account for fixed navbar */}
+      <div className="pt-24 lg:pt-36"></div>
     </>
   );
 };

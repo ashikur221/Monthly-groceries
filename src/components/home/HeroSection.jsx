@@ -9,7 +9,7 @@ const HeroSection = () => {
   return (
     <div className="flex flex-col">
       {/* Main Title */}
-      <Title72 className="text-center w-full md:w-10/12 lg:w-8/12 mx-auto px-4">
+      <Title72 className="text-3xl sm:text-4xl md:text-5xl font-bold text-black text-center w-full md:w-10/12 lg:w-8/12 mx-auto px-4">
         Your Monthly Basket, Delivered with Consistency and Care
       </Title72>
 
