@@ -1,4 +1,5 @@
 import AboutSection from "@/components/home/AboutSection";
+import BlogSection from "@/components/home/BlogSection";
 import Categories from "@/components/home/Categories";
 import HeroSection from "@/components/home/HeroSection";
 import HowShoppingWorks from "@/components/home/HowShoppingWorks";
@@ -17,6 +18,7 @@ const Home = () => {
       <QualitySection />
       <TestimonialSlider />
       <PricingSection />
+      <BlogSection />
     </div>
   );
 };
