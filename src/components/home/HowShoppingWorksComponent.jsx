@@ -3,7 +3,7 @@ import { ShoppingCart, ListChecks, Calendar, Truck } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import HeadingSection from '../common/HeadingSection';
 
-export default function HowShoppingWorks() {
+export default function HowShoppingWorksComponent() {
     const steps = [
         {
             number: '1',

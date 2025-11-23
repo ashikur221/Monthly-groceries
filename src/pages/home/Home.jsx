@@ -2,7 +2,7 @@ import AboutSection from "@/components/home/AboutSection";
 import BlogSection from "@/components/home/BlogSection";
 import Categories from "@/components/home/Categories";
 import HeroSection from "@/components/home/HeroSection";
-import HowShoppingWorks from "@/components/home/HowShoppingWorks";
+import HowShoppingWorksComponent from "@/components/home/HowShoppingWorksComponent";
 import PricingSection from "@/components/home/PricingSection";
 import QualitySection from "@/components/home/QualitySection";
 import TestimonialSlider from "@/components/home/TestimonialSlider";
@@ -16,7 +16,7 @@ const Home = () => {
       <HeroSection />
       <AboutSection />
       <Categories />
-      <HowShoppingWorks />
+      <HowShoppingWorksComponent />
       <QualitySection />
       <TestimonialSlider />
       <PricingSection />
