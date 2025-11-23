@@ -10,9 +10,9 @@ const QualitySection = () => {
                     <img src={ImageProvider.quality2} alt="" />
                     <div className="">
                         <HeadingSection
-                            labal={`Shopping Works  `}
-                            title={`How Shopping Works`}
-                            text={`Your grocery shopping made simple — just follow these easy steps.`}
+                            labal={`Monthly  Offer`}
+                            title={`Best Quality,  Healthy and Fresh Grocery`}
+                            text={`Subscribe & get your groceries delivered regularly`}
                         />
                     </div>
                     <img src={ImageProvider.quality1} alt="" />

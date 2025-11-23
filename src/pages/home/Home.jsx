@@ -7,10 +7,12 @@ import PricingSection from "@/components/home/PricingSection";
 import QualitySection from "@/components/home/QualitySection";
 import TestimonialSlider from "@/components/home/TestimonialSlider";
 import React from "react";
+import { ScrollRestoration } from "react-router-dom";
 
 const Home = () => {
   return (
     <div className=" flex flex-col gap-[120px]">
+      <ScrollRestoration />
       <HeroSection />
       <AboutSection />
       <Categories />
