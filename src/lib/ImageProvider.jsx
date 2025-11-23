@@ -7,6 +7,7 @@ import about1 from "@/assets/images/about1.png";
 import about2 from "@/assets/images/about2.png";
 import impact from "@/assets/images/impact.png";
 import ready from "@/assets/images/ready.png";
+import team from "@/assets/images/team.png";
 
 export const ImageProvider = {
     homeBanner,
@@ -17,5 +18,6 @@ export const ImageProvider = {
     about1,
     about2,
     impact,
-    ready
+    ready,
+    team
 };

@@ -1,3 +1,4 @@
+import Experties from '@/components/about/Experties'
 import OurImpact from '@/components/about/OurImpact'
 import OurValue from '@/components/about/OurValue'
 import ReadyBanner from '@/components/about/ReadyBanner'
@@ -114,6 +115,9 @@ const About = () => {
 
       <div className="bg-[#FDF5FF] ">
         <ReadyBanner />
+      </div>
+      <div className="section-padding-x">
+        <Experties />
       </div>
 
     </div>
