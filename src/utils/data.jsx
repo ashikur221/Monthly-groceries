@@ -20,7 +20,7 @@ export const navLinks = [
     {
         id: 3,
         labal: "How it works",
-        path: "/how-it-works"
+        path: "/how-shopping-works"
     },
     {
         id: 4,
