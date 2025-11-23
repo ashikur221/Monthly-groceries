@@ -6,15 +6,108 @@ import { HomeIcon } from '@/components/common/CustomIcons'
 import LeafText from '@/components/common/LeafText'
 import { Title18, Title48 } from '@/components/common/Titlte'
 import { ImageProvider } from '@/lib/ImageProvider'
-import React from 'react'
+import gsap from 'gsap'
+import { ScrollTrigger } from 'gsap/all'
+import React, { useEffect, useRef } from 'react'
 import { FaShoppingCart } from 'react-icons/fa'
 import { ScrollRestoration } from 'react-router-dom'
 
 const About = () => {
+
+  const BreadRef = useRef(null);
+  const FreshRef = useRef(null);
+  const StoryRef = useRef(null);
+  const PointRef = useRef(null);
+  const ValueRef = useRef(null);
+  const ReadyRef = useRef(null);
+  const ExpertiesRef = useRef(null);
+
+  useEffect(() => {
+    gsap.registerPlugin(ScrollTrigger);
+    gsap.fromTo(
+      BreadRef.current,
+      { opacity: 0, x: -50 },
+      {
+        opacity: 1, x: 0, duration: 1, ease: "power2.out",
+      }
+    );
+
+    gsap.fromTo(
+      FreshRef.current,
+      { opacity: 0, x: 50 },
+      {
+        opacity: 1, x: 0, duration: 1, ease: "power2.out",
+
+      }
+    );
+
+    gsap.fromTo(
+      StoryRef.current,
+      { opacity: 0, y: 50 },
+      {
+        opacity: 1, y: 0, duration: 1, ease: "power2.out",
+
+      }
+    );
+
+    gsap.fromTo(
+      PointRef.current,
+      { opacity: 0, y: 50 },
+      {
+        opacity: 1, y: 0, duration: 1, ease: "power2.out",
+        scrollTrigger: {
+          trigger: PointRef.current,
+          start: "top 60%",
+          // markers: true
+        }
+      }
+    );
+
+    gsap.fromTo(
+      ValueRef.current,
+      { opacity: 0, y: 150 },
+      {
+        opacity: 1, y: 0, duration: 1, ease: "power2.out",
+        scrollTrigger: {
+          trigger: ValueRef.current,
+          start: "top 60%",
+          // markers: true
+        }
+      }
+    );
+
+    gsap.fromTo(
+      ReadyRef.current,
+      { opacity: 0, y: 150 },
+      {
+        opacity: 1, y: 0, duration: 1, ease: "power2.out",
+        scrollTrigger: {
+          trigger: ReadyRef.current,
+          start: "top 60%",
+          // markers: true
+        }
+      }
+    );
+
+    gsap.fromTo(
+      ExpertiesRef.current,
+      { opacity: 0, y: 150 },
+      {
+        opacity: 1, y: 0, duration: 1, ease: "power2.out",
+        scrollTrigger: {
+          trigger: ExpertiesRef.current,
+          start: "top 60%",
+          // markers: true
+        }
+      }
+    );
+
+  }, [])
+
   return (
     <div className='flex flex-col gap-[120px]'>
       <ScrollRestoration />
-      <div className="section-padding-x">
+      <div ref={BreadRef} className="section-padding-x">
         <div className='flex items-center gap-2 p-5 rounded-2xl bg-[#F0F1F1] '>
           <HomeIcon />
           |
@@ -23,7 +116,7 @@ const About = () => {
       </div>
 
 
-      <div className=" section-padding-x">
+      <div ref={FreshRef} className=" section-padding-x">
         <div className="grid lg:grid-cols-2 gap-20 justify-between">
           <div className="">
             <LeafText text={'Freshness'} />
@@ -45,7 +138,7 @@ const About = () => {
         </div>
       </div>
 
-      <div className="grid lg:grid-cols-3 gap-10 section-padding-x">
+      <div ref={StoryRef} className="grid lg:grid-cols-3 gap-10 section-padding-x">
         <div className="col-span-2">
           <img src={ImageProvider.about1} alt="" />
         </div>
@@ -69,7 +162,7 @@ const About = () => {
         </div>
       </div>
 
-      <div className="section-padding-x">
+      <div ref={PointRef} className="section-padding-x">
         <div className="bg-[#A342BE] p-10 rounded-2xl grid lg:grid-cols-4 gap-10  items-center ">
           <div className="bg-white flex flex-col p-5 gap-4 rounded-2xl justify-center items-center">
             <svg xmlns="http://www.w3.org/2000/svg" width="40" height="36" viewBox="0 0 40 36" fill="none">
@@ -110,13 +203,15 @@ const About = () => {
       <div className="bg-[#FDF5FF] ">
         <OurImpact />
       </div>
+      <div className="" ref={ValueRef}>
 
-      <OurValue />
+        <OurValue />
+      </div>
 
-      <div className="bg-[#FDF5FF] ">
+      <div ref={ReadyRef} className="bg-[#FDF5FF] ">
         <ReadyBanner />
       </div>
-      <div className="section-padding-x">
+      <div ref={ExpertiesRef} className="section-padding-x">
         <Experties />
       </div>
 
