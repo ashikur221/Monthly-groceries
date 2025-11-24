@@ -83,7 +83,7 @@ const ProductCard = ({ item }) => {
       >
         <p className="text-lg font-medium mb-2">Add to Shopping Basket</p>
         <Link
-          to={`/product/1`}
+          to={`/product-details/1`}
           className="text-sm font-medium bg-white mt-6 text-black py-2 px-3 flex justify-center items-center rounded-sm "
         >
           Details &gt;&gt;

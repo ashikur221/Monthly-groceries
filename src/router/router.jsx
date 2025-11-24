@@ -1,5 +1,9 @@
+import ClientOrder from "@/components/admin/ClientOrder";
 import Dashboard from "@/components/admin/Dashboard";
+import ManageAddress from "@/components/admin/ManageAddress";
+import OrderHistory from "@/components/admin/OrderHistory";
 import AdminLayout from "@/layout/AdminLayout";
+import ClientDashboardLayout from "@/layout/ClientDashboardLayout";
 import Layout from "@/layout/Layout";
 import About from "@/pages/about/About";
 import Blog from "@/pages/blog/Blog";
@@ -15,6 +19,8 @@ import WishList from "@/pages/wishlist/WishList";
 import { createBrowserRouter } from "react-router-dom";
 
 const router = createBrowserRouter([
+
+  // frontline pages routes
   {
     path: "/",
     element: <Layout />,
@@ -33,15 +39,15 @@ const router = createBrowserRouter([
       },
       {
         path: "/blog",
-        element: <Blog/>,
+        element: <Blog />,
       },
       {
         path: "/blog/:id",
-        element: <BlogDetails/>,
+        element: <BlogDetails />,
       },
       {
         path: "/contact",
-        element: <ContactUs/>,
+        element: <ContactUs />,
       },
       {
         path: "/shop",
@@ -53,23 +59,35 @@ const router = createBrowserRouter([
       },
       {
         path: "/wishlist",
-        element: <WishList/>,
+        element: <WishList />,
       },
       {
         path: "/cart",
-        element: <Cart/>,
+        element: <Cart />,
       },
     ],
   },
   // Admin routes
   {
     path: "/dashboard",
-    element: <AdminLayout />,
+    element: <ClientDashboardLayout />,
     children: [
       {
         path: "/dashboard",
-        element: <Dashboard />, // ✅ Fixed typo
+        element: <Dashboard />,
       },
+      {
+        path: "my-orders",
+        element: <ClientOrder />
+      },
+      {
+        path: "orders-history",
+        element: <OrderHistory />
+      },
+      {
+        path: "manage-address",
+        element: <ManageAddress />
+      }
     ],
   },
 ]);

@@ -12,7 +12,7 @@
 
   /* color */
 
-  --color-primaryColor: #8A389A;
+  --color-primaryColor: #A342BE;
   --color-secondaryColor: #5C5C5C;
   --color-bg-custom: linear-gradient(red, yellow);
 
@@ -225,6 +225,8 @@ body {
 .bg-custom {
   background: var(--color-bg-custom);
 }
+
+
 
 .marginTop{
   margin-top: 60px;
