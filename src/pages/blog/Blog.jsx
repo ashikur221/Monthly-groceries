@@ -1,9 +1,31 @@
 import { ImageProvider } from '@/lib/ImageProvider';
+import gsap from 'gsap';
+import { ScrollTrigger } from 'gsap/all';
 import { ArrowRight, Calendar, HomeIcon, Search, User } from 'lucide-react';
-import React from 'react'
+import React, { useEffect, useRef } from 'react'
 import { Link, ScrollRestoration } from 'react-router-dom';
 
 const Blog = () => {
+
+  const BlogRef = useRef(null);
+  const CategoryRef = useRef(null);
+
+  useEffect(() => {
+    gsap.registerPlugin(ScrollTrigger);
+    gsap.fromTo(
+      BlogRef.current,
+      { opacity: 0, y: -50 },
+      { opacity: 1, y: 0, duration: 1, ease: "power2.out" }
+    );
+    gsap.fromTo(
+      CategoryRef.current,
+      { opacity: 0, x: -50 },
+      { opacity: 1, x: 0, duration: 1, ease: "power2.out" }
+    );
+
+  }, []);
+
+
   const blogPosts = [
     {
       id: 1,
@@ -84,7 +106,7 @@ const Blog = () => {
         </div>
       </div>
       <div className='grid gap-20 lg:grid-cols-3'>
-        <div className="space-y-8">
+        <div ref={CategoryRef} className="space-y-8">
           <div className="bg-[#F0F1F1] flex items-center p-5 rounded-2xl gap-2">
             <Search />
             <input type="text" placeholder='Enter Keyword' className='w-full bg-[#F0F1F1] outline-none' />
@@ -159,7 +181,7 @@ const Blog = () => {
             </div>
           </div>
         </div>
-        <div className="lg:col-span-2">
+        <div ref={BlogRef} className="lg:col-span-2">
           <div className="">
             {/* Blog Cards Grid */}
             <div className="grid grid-cols-1 md:grid-cols-2  gap-6">

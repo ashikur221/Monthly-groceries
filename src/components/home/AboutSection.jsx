@@ -1,10 +1,13 @@
-import React from "react";
+import React, { useEffect, useRef } from "react";
 import AboutImage from "@/assets/images/about.png";
 import LeafText from "../common/LeafText";
 import { Title18, Title48 } from "../common/Titlte";
 import { FaLeaf, FaClock, FaSync, FaLanguage } from "react-icons/fa";
 import PrimaryButton from "../common/PrimaryButton";
 import { ImageProvider } from "@/lib/ImageProvider";
+import gsap from "gsap";
+import { ScrollTrigger } from "gsap/all";
+
 
 const features = [
   {
@@ -30,10 +33,51 @@ const features = [
 ];
 
 const AboutSection = () => {
+
+  const ImgRef = useRef(null);
+  const TextRef = useRef(null);
+
+  useEffect(() => {
+    gsap.registerPlugin(ScrollTrigger);
+
+    gsap.fromTo(
+      ImgRef.current,
+      { opacity: 0, x: 50 },
+      {
+        opacity: 1,
+        x: 0,
+        duration: 1,
+        ease: "power2.out",
+        scrollTrigger: {
+          trigger: ImgRef.current,
+          start: "top 60%",
+          // markers: true,
+        },
+      }
+    );
+
+    gsap.fromTo(
+      TextRef.current,
+      { opacity: 0, x: -50 },
+      {
+        opacity: 1,
+        x: 0,
+        duration: 1,
+        ease: "power2.out",
+        scrollTrigger: {
+          trigger: TextRef.current,
+          start: "top 60%",
+          // markers: true,
+        },
+      }
+    );
+  }, []);
+
+
   return (
     <div className="section-padding-x section-padding-y bg-[#FDF5FF] flex flex-col lg:flex-row w-full gap-12 lg:gap-16 xl:gap-[120px] items-center">
       {/* Left image */}
-      <div className="w-full lg:w-1/2 order-2 lg:order-1">
+      <div ref={ImgRef} className="w-full lg:w-1/2 order-2 lg:order-1">
         <img
           src={ImageProvider.Door}
           className="w-full h-auto max-w-[600px] mx-auto lg:max-w-none object-cover rounded-2xl"
@@ -42,7 +86,7 @@ const AboutSection = () => {
       </div>
 
       {/* Right content */}
-      <div className="flex flex-col gap-8 lg:gap-12 w-full lg:w-1/2 order-1 lg:order-2">
+      <div ref={TextRef} className="flex flex-col gap-8 lg:gap-12 w-full lg:w-1/2 order-1 lg:order-2">
         <div className="flex flex-col gap-6 lg:gap-9">
           <div className="flex flex-col items-center lg:items-start gap-3 text-center lg:text-left">
             <LeafText text={`About us`} />
