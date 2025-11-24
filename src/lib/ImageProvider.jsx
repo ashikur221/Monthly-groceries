@@ -15,8 +15,10 @@ import recent1 from "@/assets/images/Recent1.png";
 import recent2 from "@/assets/images/recent2.png";
 import recent3 from "@/assets/images/recent3.png";
 import blogDetails from "@/assets/images/blogDetails.png";
+import tomato from "@/assets/images/tomato.png";
 
 export const ImageProvider = {
+    tomato,
     blogDetails,
     homeBanner,
     NavLogo,

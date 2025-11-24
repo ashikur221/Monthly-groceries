@@ -12,8 +12,8 @@
 
   /* color */
 
-  --color-primaryColor: #8A389A;
-  --color-secondaryColor: #5C5C5C;
+  --color-primaryColor: #8a389a;
+  --color-secondaryColor: #5c5c5c;
   --color-bg-custom: linear-gradient(red, yellow);
 
   /* breakpoint */
@@ -225,3 +225,5 @@ body {
 .bg-custom {
   background: var(--color-bg-custom);
 }
+
+
