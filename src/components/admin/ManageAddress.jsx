@@ -2,6 +2,16 @@ import React from 'react';
 import { useForm } from 'react-hook-form';
 import { User, Mail, Phone, Edit } from 'lucide-react';
 
+import {
+    Dialog,
+    DialogContent,
+    DialogDescription,
+    DialogHeader,
+    DialogTitle,
+    DialogTrigger,
+} from "@/components/ui/dialog"
+import EditAddressForm from './EditAddressForm';
+
 
 const ManageAddress = () => {
     const { register, handleSubmit, formState: { errors } } = useForm({
@@ -24,16 +34,7 @@ const ManageAddress = () => {
         <div>
 
             <div className="border shadow-lg rounded-2xl p-5 space-y-4">
-                <div className="bg-[#F5F5F6] p-4 rounded-lg flex items-center justify-between">
-                    <div className="">
-                        <p className="lg:text-2xl font-semibold">Bessie Cooper</p>
-                        <p className="text-sm text-gray-500">2464 Royal Ln. Mesa, New Jersey 45463</p>
-                    </div>
-                    <div className="flex gap-4">
-                        <button className='bg-green-600 text-white px-4 py-2 rounded'>Edit</button>
-                        <button className='bg-red-600 text-white px-4 py-2 rounded'>Delete</button>
-                    </div>
-                </div>
+
 
                 <div className="bg-[#F5F5F6] p-4 rounded-lg flex items-center justify-between">
                     <div className="">
@@ -41,7 +42,21 @@ const ManageAddress = () => {
                         <p className="text-sm text-gray-500">2464 Royal Ln. Mesa, New Jersey 45463</p>
                     </div>
                     <div className="flex gap-4">
-                        <button className='bg-green-600 text-white px-4 py-2 rounded'>Edit</button>
+
+                        <Dialog>
+                            <DialogTrigger asChild>
+                                <button className='bg-green-600 text-white px-4 py-2 rounded'>Edit</button>
+                            </DialogTrigger>
+                            <DialogContent className="!max-w-[800px] max-h-[90vh] overflow-y-auto">
+                                <DialogHeader>
+                                    <DialogTitle className="lg:text-2xl my-4 font-semibold">Edit Delivery Address</DialogTitle>
+                                    <p className='text-gray-500'>Update the address details below. Changes will be saved to your account.</p>
+                                </DialogHeader>
+
+                                {/* Form */}
+                                <EditAddressForm />
+                            </DialogContent>
+                        </Dialog>
                         <button className='bg-red-600 text-white px-4 py-2 rounded'>Delete</button>
                     </div>
                 </div>
