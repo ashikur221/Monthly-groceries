@@ -1,9 +1,18 @@
-import React from 'react'
+import Categories from "@/components/home/Categories";
+import AllProduct from "@/components/shop/AllProduct";
+import ShopHeader from "@/components/shop/ShopHeader";
+import React from "react";
 
 const Shop = () => {
   return (
-    <div>Shop</div>
-  )
-}
+    <div className="  marginTop min-h-screen flex flex-col gap-[120px]">
+     <div className="section-padding-x">
+       <ShopHeader title={`Categories`} />
+     </div>
+      <Categories />
+      <AllProduct/>
+    </div>
+  );
+};
 
-export default Shop
+export default Shop;
