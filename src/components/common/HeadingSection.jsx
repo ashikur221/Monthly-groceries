@@ -9,8 +9,7 @@ const HeadingSection = ({ title, text, labal }) => {
       <div className=" flex flex-col text-center gap-6">
         <Title48>{title}</Title48>
         <Title18>
-          Discover fresh food, home care, and everyday items — all ready for
-          your monthly delivery.
+          {text}
         </Title18>
       </div>
     </div>

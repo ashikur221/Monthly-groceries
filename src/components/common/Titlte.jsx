@@ -1,6 +1,6 @@
 export const Title72 = ({ children, className }) => {
   return (
-    <h1 className={`${className} text-[72px] font-bold text-black`}>
+    <h1 className={`${className} lg:text-[72px] font-bold text-black`}>
       {children}
     </h1>
   );
