@@ -9,6 +9,7 @@ import About from "@/pages/about/About";
 import Blog from "@/pages/blog/Blog";
 import BlogDetails from "@/pages/blogDetails/BlogDetails";
 import Cart from "@/pages/cart/Cart";
+import CheckoutPage from "@/pages/checkout/CheckoutPage";
 import ContactUs from "@/pages/contact/ContactUs";
 import Home from "@/pages/home/Home";
 import ProductDetails from "@/pages/productDetails/ProductDetails";
@@ -64,6 +65,10 @@ const router = createBrowserRouter([
       {
         path: "/cart",
         element: <Cart />,
+      },
+      {
+        path: "/checkout",
+        element: <CheckoutPage/>,
       },
     ],
   },
