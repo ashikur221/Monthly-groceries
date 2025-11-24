@@ -1,10 +1,30 @@
 import { Title48 } from '@/components/common/Titlte'
+import gsap from 'gsap'
+import { ScrollTrigger } from 'gsap/all'
 import { HomeIcon, Search } from 'lucide-react'
-import React from 'react'
+import React, { useEffect, useRef } from 'react'
 import { useForm } from 'react-hook-form'
 import { ScrollRestoration } from 'react-router-dom'
 
 const ContactUs = () => {
+
+  const TextRef = useRef(null);
+  const FormRef = useRef(null);
+
+  useEffect(() => {
+    gsap.registerPlugin(ScrollTrigger);
+    gsap.fromTo(
+      TextRef.current,
+      { opacity: 0, x: 50 },
+      { opacity: 1, x: 0, duration: 1, ease: "power2.out" }
+    );
+    gsap.fromTo(
+      FormRef.current,
+      { opacity: 0, x: -50 },
+      { opacity: 1, x: 0, duration: 1, ease: "power2.out" }
+    );
+
+  }, []);
 
   const {
     register,
@@ -27,7 +47,7 @@ const ContactUs = () => {
       </div>
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-20">
-        <div className="space-y-8">
+        <div ref={TextRef} className="space-y-8">
           <Title48>Contact Us</Title48>
           <p className="">
             Lorem ipsum dolor sit amet consectetur. Nunc ipsum tincidunt dictum donec dui in cursus risus. Nunc lacus egestas ipsum dictumst volutpat est sed diam tincidunt. Amet adipiscing molestie amet cum varius egestas sem tellus.
@@ -64,7 +84,7 @@ const ContactUs = () => {
           </div>
         </div>
 
-        <form onSubmit={handleSubmit(onSubmit)} className="flex flex-col gap-6">
+        <form ref={FormRef} onSubmit={handleSubmit(onSubmit)} className="flex flex-col gap-6">
           <div className="flex flex-col gap-2">
             <label htmlFor="">Name*</label>
             <div className="bg-[#F0F1F1] flex items-center p-5 rounded-2xl gap-2">

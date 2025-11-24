@@ -4,11 +4,82 @@ import LeafText from '@/components/common/LeafText'
 import { Title48 } from '@/components/common/Titlte'
 import HowShoppingWorksComponent from '@/components/home/HowShoppingWorksComponent'
 import { HomeIcon, User } from 'lucide-react'
-import React from 'react'
+import React, { useEffect, useRef } from 'react'
 import { ScrollRestoration } from 'react-router-dom'
 import FAQ from './FAQ'
+import gsap from 'gsap'
+import { ScrollTrigger } from 'gsap/all'
 
 const HowShoppingWorks = () => {
+  const BreadRef = useRef(null);
+  const CustomerRef = useRef(null);
+  const WorkRef = useRef(null);
+  const ReadyRef = useRef(null);
+  const FAQRef = useRef(null);
+
+
+
+  useEffect(() => {
+    gsap.registerPlugin(ScrollTrigger);
+    gsap.fromTo(
+      BreadRef.current,
+      { opacity: 0, x: -50 },
+      {
+        opacity: 1, x: 0, duration: 1, ease: "power2.out",
+      }
+    );
+
+    gsap.fromTo(
+      CustomerRef.current,
+      { opacity: 0, y: 150 },
+      {
+        opacity: 1, y: 0, duration: 1, ease: "power2.out",
+        scrollTrigger: {
+          trigger: CustomerRef.current,
+          start: "top 60%",
+          // markers: true
+        }
+      }
+    );
+
+    gsap.fromTo(
+      WorkRef.current,
+      { opacity: 0, y: 150 },
+      {
+        opacity: 1, y: 0, duration: 1, ease: "power2.out",
+        scrollTrigger: {
+          trigger: WorkRef.current,
+          start: "top 60%",
+          // markers: true,
+        }
+      });
+
+    gsap.fromTo(
+      ReadyRef.current,
+      { opacity: 0, y: -150 },
+      {
+        opacity: 1, y: 0, duration: 1, ease: "power2.out",
+        scrollTrigger: {
+          trigger: ReadyRef.current,
+          start: "top 50%",
+          // markers: true
+        }
+      }
+    );
+
+    gsap.fromTo(
+      FAQRef.current,
+      { opacity: 0, y: 150 },
+      {
+        opacity: 1, y: 0, duration: 1, ease: "power2.out",
+        scrollTrigger: {
+          trigger: FAQRef.current,
+          start: "top 50%",
+          // markers: true
+        }
+      }
+    );
+  }, [])
 
   const blogPosts = [
     {
@@ -49,7 +120,7 @@ const HowShoppingWorks = () => {
   return (
     <div className='flex flex-col gap-[120px]'>
       <ScrollRestoration />
-      <div className="section-padding-x">
+      <div ref={BreadRef} className="section-padding-x">
         <div className='flex items-center gap-2 p-5 rounded-2xl bg-[#F0F1F1] '>
           <HomeIcon />
           |
@@ -57,61 +128,67 @@ const HowShoppingWorks = () => {
         </div>
       </div>
 
+      <div ref={CustomerRef}>
+        <div className="section-padding-x">
+          <HeadingSection
+            labal={"Customers love"}
+            title={"Why Customers Love Us"}
+            text={"Experience the difference with every order"}
+          />
+        </div>
 
-      <div className="section-padding-x">
-        <HeadingSection
-          labal={"Customers love"}
-          title={"Why Customers Love Us"}
-          text={"Experience the difference with every order"}
-        />
-      </div>
+        <div className=" section-padding-x">
+          <div className="">
+            {/* Blog Cards Grid */}
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              {blogPosts.map((post) => (
+                <div
+                  key={post.id}
+                  className="bg-white rounded-2xl overflow-hidden   transition-shadow group"
+                >
+                  {/* Image Container */}
+                  <div className="relative h-[350px] overflow-hidden">
+                    <img
+                      src={post.image}
+                      alt={post.title}
+                      className="w-full  rounded-2xl  h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                    />
 
-      <div className=" section-padding-x">
-        <div className="">
-          {/* Blog Cards Grid */}
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {blogPosts.map((post) => (
-              <div
-                key={post.id}
-                className="bg-white rounded-2xl overflow-hidden   transition-shadow group"
-              >
-                {/* Image Container */}
-                <div className="relative h-[350px] overflow-hidden">
-                  <img
-                    src={post.image}
-                    alt={post.title}
-                    className="w-full  rounded-2xl  h-full object-cover group-hover:scale-105 transition-transform duration-300"
-                  />
+                  </div>
 
+                  {/* Content */}
+                  <div className="p-6">
+
+
+                    {/* Title */}
+                    <h3 className="text-xl font-bold text-gray-900 mb-3 leading-tight group-hover:text-purple-600 transition-colors">
+                      {post.title}
+                    </h3>
+
+                    {/* Description */}
+                    <p className="text-gray-600 text-sm leading-relaxed mb-4">
+                      {post.description}
+                    </p>
+
+
+                  </div>
                 </div>
-
-                {/* Content */}
-                <div className="p-6">
-
-
-                  {/* Title */}
-                  <h3 className="text-xl font-bold text-gray-900 mb-3 leading-tight group-hover:text-purple-600 transition-colors">
-                    {post.title}
-                  </h3>
-
-                  {/* Description */}
-                  <p className="text-gray-600 text-sm leading-relaxed mb-4">
-                    {post.description}
-                  </p>
-
-
-                </div>
-              </div>
-            ))}
+              ))}
+            </div>
           </div>
         </div>
       </div>
 
-      <HowShoppingWorksComponent />
+      <div ref={WorkRef}>
+        <HowShoppingWorksComponent />
+      </div>
 
-      <ReadyBanner />
-
-      <FAQ />
+      <div ref={ReadyRef}>
+        <ReadyBanner />
+      </div>
+      <div ref={FAQRef}>
+        <FAQ />
+      </div>
 
     </div>
   )
