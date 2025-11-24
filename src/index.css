@@ -225,3 +225,10 @@ body {
 .bg-custom {
   background: var(--color-bg-custom);
 }
+
+.marginTop{
+  margin-top: 60px;
+}
+button{
+  cursor: pointer;
+}

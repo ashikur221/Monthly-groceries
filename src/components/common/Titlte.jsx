@@ -34,3 +34,24 @@ export const Title16 = ({ children, className }) => {
     </p>
   );
 };
+export const Title14 = ({ children, className }) => {
+  return (
+    <p className={`${className} text-[14px] font-normal text-secondaryColor`}>
+        {children}
+    </p>
+  );
+};
+export const Title24 = ({ children, className }) => {
+  return (
+    <p className={`${className} text-[24px] font-semibold text-black`}>
+        {children}
+    </p>
+  );
+};
+export const Title32 = ({ children, className }) => {
+  return (
+    <p className={`${className} text-[32px] font-semibold text-black`}>
+        {children}
+    </p>
+  );
+};

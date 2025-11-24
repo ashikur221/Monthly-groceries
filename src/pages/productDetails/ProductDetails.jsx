@@ -2,7 +2,9 @@ import React from 'react'
 
 const ProductDetails = () => {
   return (
-    <div>ProductDetails</div>
+    <div className=' section-padding-x '>
+
+    </div>
   )
 }
 
