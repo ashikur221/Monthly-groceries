@@ -11,6 +11,7 @@ import BlogDetails from "@/pages/blogDetails/BlogDetails";
 import Cart from "@/pages/cart/Cart";
 import CheckoutPage from "@/pages/checkout/CheckoutPage";
 import ContactUs from "@/pages/contact/ContactUs";
+import DeliveryArea from "@/pages/deliveryArea/DeliveryArea";
 import Home from "@/pages/home/Home";
 import ProductDetails from "@/pages/productDetails/ProductDetails";
 import Shop from "@/pages/shop/Shop";
@@ -53,6 +54,10 @@ const router = createBrowserRouter([
       {
         path: "/shop",
         element: <Shop />,
+      },
+      {
+        path: "/delivery-area",
+        element: <DeliveryArea />,
       },
       {
         path: "/product-details/:id",
