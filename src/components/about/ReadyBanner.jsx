@@ -1,5 +1,6 @@
 import { ImageProvider } from '@/lib/ImageProvider';
 import React from 'react';
+import { Link } from 'react-router-dom';
 
 const ReadyBanner = () => {
     return (
@@ -21,9 +22,9 @@ const ReadyBanner = () => {
                 <p className="mb-4 sm:mb-5 md:mb-6 text-sm sm:text-base md:text-lg lg:text-xl leading-relaxed max-w-2xl mx-auto">
                     Join thousands of happy customers who trust us for their daily grocery needs — fresh, fast, and affordable.
                 </p>
-                <button className="bg-white text-primaryColor px-4 py-2 sm:px-5 sm:py-2.5 md:px-6 md:py-3 rounded-xl md:rounded-2xl font-semibold hover:bg-gray-100 transition duration-300 ease-in-out text-sm sm:text-base">
+                <Link to={`/products`} className="bg-white mt-3 text-primaryColor px-4 py-2 sm:px-5 sm:py-2.5 md:px-6 md:py-3 rounded-xl md:rounded-2xl font-semibold hover:bg-gray-100 transition duration-300 ease-in-out text-sm sm:text-base">
                     Start Shopping Now
-                </button>
+                </Link>
             </div>
         </div>
     );

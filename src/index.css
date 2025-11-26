@@ -62,6 +62,10 @@ body {
   font-family: var(--font-manrope);
 }
 
+html {
+  scroll-behavior: smooth;
+}
+
 /* radius */
 .radius-lg {
   border-radius: var(--radius-lg);

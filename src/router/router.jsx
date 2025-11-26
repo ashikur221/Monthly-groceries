@@ -60,7 +60,7 @@ const router = createBrowserRouter([
         element: <ContactUs />,
       },
       {
-        path: "/shop",
+        path: "/products",
         element: <Shop />,
       },
       {
