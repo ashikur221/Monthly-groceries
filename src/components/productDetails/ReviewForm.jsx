@@ -81,16 +81,16 @@ const ReviewForm = () => {
   return (
     <div className="">
       <div className="">
-        <h1 className="text-2xl font-semibold text-gray-900 mb-2">
+        <h1 className="md:text-2xl text-xl font-semibold text-gray-900 mb-2">
           Add Your Review
         </h1>
-        <p className="text-sm text-gray-600 mb-8">
+        <p className="text-sm text-gray-600 lg:mb-8 mb-4">
           Your email address will not be published. Required fields are marked
         </p>
 
         <form onSubmit={handleSubmit(onSubmit)} className="space-y-6">
           {/* Name + Email */}
-          <div className="grid grid-cols-2 gap-6">
+          <div className="grid sm:grid-cols-2 gap-6">
             {/* Name */}
             <div>
               <label className="text-sm font-medium text-gray-900 mb-2 block">

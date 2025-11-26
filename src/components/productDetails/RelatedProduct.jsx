@@ -13,7 +13,7 @@ import "swiper/css/navigation";
 
 const RelatedProduct = () => {
   return (
-    <div className="relative flex flex-col gap-[60px]">
+    <div className="relative flex flex-col xlg:gap-[60px] md:gap-10 gap-3">
       <HeadingSection
         labal="Related Product"
         title="Explore Related Products"
