@@ -6,13 +6,13 @@ import RightInfo from "./RightInfo";
 
 const DetailsRowOne = () => {
   return (
-    <div className="bg-white p-8 rounded-lg">
-      <div className="flex gap-12">
+    <div className="bg-white xlg:p-8 p-4 rounded-lg">
+      <div className="flex xmd:flex-row flex-col xlg:gap-12 gap-6">
         {/* Left side - Product Images */}
-        <div className=" w-[40%]">
+        <div className=" xmd:w-[40%] w-full">
           <LeftImageSlide />
         </div>
-        <div className=" w-[60%]">
+        <div className=" xmd:w-[60%] w-full">
           <RightInfo />
         </div>
       </div>
