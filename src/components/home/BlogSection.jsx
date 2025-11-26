@@ -2,12 +2,13 @@ import React from 'react';
 import LeafText from '../common/LeafText';
 import { Title18, Title48 } from '../common/Titlte';
 import { Calendar, User, ArrowRight } from 'lucide-react';
+import { ImageProvider } from '@/lib/ImageProvider';
 
 const BlogSection = () => {
     const blogPosts = [
         {
             id: 1,
-            image: 'https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=800&h=600&fit=crop',
+            image: ImageProvider.article1,
             category: 'Grocery Tips',
             categoryColor: 'bg-orange-400',
             author: 'By Seiran Rahman',
@@ -18,7 +19,7 @@ const BlogSection = () => {
         },
         {
             id: 2,
-            image: 'https://images.unsplash.com/photo-1592921870789-04563d55041c?w=800&h=600&fit=crop',
+            image: ImageProvider.article2,
             category: 'Grocery Tips',
             categoryColor: 'bg-orange-400',
             author: 'By Nadia Karim',
@@ -29,7 +30,7 @@ const BlogSection = () => {
         },
         {
             id: 3,
-            image: 'https://images.unsplash.com/photo-1570913149827-d2ac84ab3f9a?w=800&h=600&fit=crop',
+            image: ImageProvider.article3,
             category: 'Grocery Tips',
             categoryColor: 'bg-orange-400',
             author: 'By Laila Chowdhury',
