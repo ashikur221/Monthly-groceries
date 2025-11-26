@@ -19,8 +19,14 @@ import tomato from "@/assets/images/tomato.png";
 import article1 from "@/assets/images/article1.png";
 import article2 from "@/assets/images/article2.png";
 import article3 from "@/assets/images/article3.png";
+import testimonial1 from "@/assets/images/testimonial1.png";
+import testimonial2 from "@/assets/images/testimonial2.png";
+import testimonial3 from "@/assets/images/testimonial3.png";
 
 export const ImageProvider = {
+    testimonial1,
+    testimonial2,
+    testimonial3,
     article1,
     article2,
     article3,
