@@ -8,6 +8,7 @@ import "swiper/css/navigation";
 import "swiper/css/pagination";
 import "swiper/css/effect-coverflow";
 import HeadingSection from "../common/HeadingSection";
+import { ImageProvider } from "@/lib/ImageProvider";
 
 export default function TestimonialSlider() {
     const prevRef = useRef(null);
@@ -16,39 +17,47 @@ export default function TestimonialSlider() {
     const testimonials = [
         {
             id: 1,
-            name: "Mohammed Ahameed",
-            handle: "@MohammedAhameed",
-            image: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&h=150&fit=crop",
-            text: "The site used to be confusing, but now! The interface is everything I need in one place.",
+            name: "Zayan Rahman",
+            handle: "@zayan Rahman",
+            image: ImageProvider.testimonial1,
+            text: "Odio massa non tellus hendrerit mattis integer urna euismod. Tellus lorem mattis vitae viverra. Tortor eget proin quis donec lobortis laoreet. Vulputate nulla quam.",
         },
         {
             id: 2,
-            name: "Maira Rahman",
-            handle: "@Sarah_Rahman",
-            image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&h=150&fit=crop",
-            text: "GroBasket has completely simplified my weekly shopping! I just set my list once, and fresh groceries arrive on time every month. No more last-minute store runs!",
-        },
-        {
-            id: 3,
-            name: "Zayan Rahman",
-            handle: "@zayanRahman",
-            image: "https://images.unsplash.com/photo-1600486913747-55e5470d6f40?w=150&h=150&fit=crop",
-            text: "Odio massa non tellus hendrerit mattis integer urna euismod. Tellus lorem mattis vitae viverra. Turtor eget proin quis donec lobortis laoreet. Vulputate nulla quam.",
-        },
-        {
-            id: 4,
             name: "Taha Ahmed",
-            handle: "@TahaAhmed",
-            image: "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=150&h=150&fit=crop",
+            handle: "@Taha Ahmed",
+            image: ImageProvider.testimonial2,
             text: "The delivery is always on schedule and the products are super fresh. I love the flexibility to skip or adjust my order whenever I need.",
         },
         {
-            id: 5,
-            name: "Abir Rahman",
-            handle: "@AbirRahman",
-            image: "https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=150&h=150&fit=crop",
-            text: "As someone who cooks daily, freshness matter most. My fruits always arrive crisp, and I recommend this service!",
+            id: 3,
+            name: "Maira Rahman",
+            handle: "@Sarah_ Rahman",
+            image: ImageProvider.testimonial3,
+            text: "Odio massa non tellus hendrerit mattis integer urna euismod. Tellus lorem mattis vitae viverra. Turtor eget proin quis donec lobortis laoreet. Vulputate nulla quam.",
         },
+        {
+            id: 1,
+            name: "Zayan Rahman",
+            handle: "@zayan Rahman",
+            image: ImageProvider.testimonial1,
+            text: "Odio massa non tellus hendrerit mattis integer urna euismod. Tellus lorem mattis vitae viverra. Tortor eget proin quis donec lobortis laoreet. Vulputate nulla quam.",
+        },
+        {
+            id: 2,
+            name: "Taha Ahmed",
+            handle: "@Taha Ahmed",
+            image: ImageProvider.testimonial2,
+            text: "The delivery is always on schedule and the products are super fresh. I love the flexibility to skip or adjust my order whenever I need.",
+        },
+        {
+            id: 3,
+            name: "Maira Rahman",
+            handle: "@Sarah_ Rahman",
+            image: ImageProvider.testimonial3,
+            text: "Odio massa non tellus hendrerit mattis integer urna euismod. Tellus lorem mattis vitae viverra. Turtor eget proin quis donec lobortis laoreet. Vulputate nulla quam.",
+        },
+
     ];
 
     return (
@@ -103,7 +112,7 @@ export default function TestimonialSlider() {
                         }}
                         pagination={{
                             clickable: true,
-                            bulletActiveClass: '!bg-purple-600 !w-8',
+                            bulletActiveClass: '!bg-purple-600',
                             bulletClass: 'swiper-pagination-bullet !bg-gray-300'
                         }}
                         navigation={{
@@ -123,7 +132,7 @@ export default function TestimonialSlider() {
                     >
                         {testimonials.map((testimonial) => (
                             <SwiperSlide key={testimonial.id} className="!flex !justify-center">
-                                <div className="bg-white rounded-3xl p-8 shadow-lg w-full max-w-lg mx-auto h-full">
+                                <div className="bg-white rounded-3xl p-8 w-full max-w-lg mx-auto h-full">
                                     {/* Avatar */}
                                     <div className="flex justify-center mb-6">
                                         <img
