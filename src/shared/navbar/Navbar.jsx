@@ -72,7 +72,8 @@ const Navbar = () => {
         <div className="hidden lg:flex items-center gap-6 xl:gap-8">
           <div className="flex items-center gap-2 xl:gap-3">
             {navIcons.map((item, index) => (
-              <span
+              <Link
+                to={item.path}
                 key={index}
                 className={`w-10 h-10 xl:w-[42px] xl:h-[42px] border rounded-full flex justify-center items-center text-black hover:bg-primaryColor hover:text-white transition-all duration-300 cursor-pointer ${
                   scrolled 
@@ -81,7 +82,7 @@ const Navbar = () => {
                 }`}
               >
                 <item.labal className="text-sm xl:text-base" />
-              </span>
+              </Link>
             ))}
           </div>
           <div className="hidden xl:block">

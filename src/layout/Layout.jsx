@@ -1,6 +1,6 @@
 import Footer from "@/shared/footer/Footer";
 import Navbar from "@/shared/navbar/Navbar";
-import { Outlet, useLocation } from "react-router-dom";
+import { Outlet, useLocation,ScrollRestoration } from "react-router-dom";
 
 const Layout = () => {
   const { pathname } = useLocation();
@@ -10,6 +10,7 @@ const Layout = () => {
 
   return (
     <>
+    <ScrollRestoration/>
       {!hideLayout && <Navbar />}
       <Outlet />
       {!hideLayout && <Footer />}

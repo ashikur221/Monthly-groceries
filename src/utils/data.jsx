@@ -67,7 +67,7 @@ export const navIcons = [
     {
         id: 4,
         labal: Avataricon,
-        path: "/profile"
+        path: "/auth/sign-in"
     },
     {
         id: 5,
