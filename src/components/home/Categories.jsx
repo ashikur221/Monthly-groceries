@@ -20,7 +20,7 @@ const Categories = () => {
           text={`Discover fresh food, home care, and everyday items — all ready for your monthly delivery.`}
         />
 
-        <div className="flex justify-end items-end">
+        <div className="flex justify-center lg:justify-end items-end">
           <Link
             to={`#`}
             className="text-primaryColor font-medium underline text-lg"

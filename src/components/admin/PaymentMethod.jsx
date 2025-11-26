@@ -26,7 +26,7 @@ const PaymentMethod = () => {
     return (
         <div>
 
-            <div className="border shadow-lg rounded-2xl p-5 space-y-4">
+            <div className="border shadow-lg rounded-2xl p-5 space-y-4 mb-5">
                 <div className="bg-[#F5F5F6] p-4 rounded-lg flex items-center justify-between">
                     <div className="flex items-center gap-2">
                         <FcGoogle className="text-3xl text-[#4285F4]" />
