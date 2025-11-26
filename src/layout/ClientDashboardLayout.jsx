@@ -14,8 +14,8 @@ const ClientDashboardLayout = () => {
         { path: "/dashboard/my-orders", label: "My Orders", icon: ShoppingBag },
         { path: "/dashboard/orders-history", label: "Order History", icon: Clock },
         { path: "/dashboard/manage-address", label: "Manage Address", icon: MapPin },
-        { path: "/dashboard/payment", label: "Payment Method", icon: CreditCard },
-        { path: "/dashboard/password", label: "Password Manager", icon: Lock },
+        { path: "/dashboard/payment-method", label: "Payment Method", icon: CreditCard },
+        { path: "/dashboard/password-manager", label: "Password Manager", icon: Lock },
     ];
 
     // Function to get breadcrumb text based on current path
