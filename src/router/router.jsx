@@ -2,6 +2,8 @@ import ClientOrder from "@/components/admin/ClientOrder";
 import Dashboard from "@/components/admin/Dashboard";
 import ManageAddress from "@/components/admin/ManageAddress";
 import OrderHistory from "@/components/admin/OrderHistory";
+import PasswordManager from "@/components/admin/PasswordManager";
+import PaymentMethod from "@/components/admin/PaymentMethod";
 import AdminLayout from "@/layout/AdminLayout";
 import ClientDashboardLayout from "@/layout/ClientDashboardLayout";
 import Layout from "@/layout/Layout";
@@ -11,6 +13,8 @@ import BlogDetails from "@/pages/blogDetails/BlogDetails";
 import Cart from "@/pages/cart/Cart";
 import CheckoutPage from "@/pages/checkout/CheckoutPage";
 import ContactUs from "@/pages/contact/ContactUs";
+import DeliveryArea from "@/pages/deliveryArea/DeliveryArea";
+import ErrorPage from "@/pages/ErrorPage";
 import Home from "@/pages/home/Home";
 import ProductDetails from "@/pages/productDetails/ProductDetails";
 import Shop from "@/pages/shop/Shop";
@@ -55,6 +59,10 @@ const router = createBrowserRouter([
         element: <Shop />,
       },
       {
+        path: "/delivery-area",
+        element: <DeliveryArea />,
+      },
+      {
         path: "/product-details/:id",
         element: <ProductDetails />,
       },
@@ -68,11 +76,11 @@ const router = createBrowserRouter([
       },
       {
         path: "/checkout",
-        element: <CheckoutPage/>,
+        element: <CheckoutPage />,
       },
     ],
   },
-  // Admin routes
+  // client Dashboard routes
   {
     path: "/dashboard",
     element: <ClientDashboardLayout />,
@@ -92,9 +100,21 @@ const router = createBrowserRouter([
       {
         path: "manage-address",
         element: <ManageAddress />
+      },
+      {
+        path: "payment-method",
+        element: <PaymentMethod />
+      },
+      {
+        path: "password-manager",
+        element: <PasswordManager />
       }
     ],
   },
+  {
+    path: "*",
+    element: <ErrorPage />
+  }
 ]);
 
 export default router;

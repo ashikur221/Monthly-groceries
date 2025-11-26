@@ -15,7 +15,7 @@ export const Title18 = ({ children, className }) => {
 };
 export const Title48 = ({ children, className }) => {
   return (
-    <p className={`${className} text-[48px] font-bold text-black`}>
+    <p className={`${className} lg:text-[48px] font-bold text-black`}>
         {children}
     </p>
   );

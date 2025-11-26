@@ -36,7 +36,7 @@ const ContactUs = () => {
   const onSubmit = (data) => console.log(data)
 
   return (
-    <div className="section-padding-x flex flex-col gap-[120px]">
+    <div className="section-padding-x flex flex-col gap-10 lg:gap-[120px]">
       <ScrollRestoration />
       <div className="">
         <div className='flex items-center gap-2 p-5 rounded-2xl bg-[#F0F1F1] '>
