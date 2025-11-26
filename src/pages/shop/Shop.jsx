@@ -5,7 +5,7 @@ import React from "react";
 
 const Shop = () => {
   return (
-    <div className="  marginTop min-h-screen flex flex-col gap-[120px]">
+    <div className="  marginTop min-h-screen flex flex-col xl:gap-[120px] lg:gap-[60px] gap-10">
      <div className="section-padding-x">
        <ShopHeader title={`Categories`} />
      </div>

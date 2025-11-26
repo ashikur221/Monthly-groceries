@@ -124,7 +124,7 @@ const AboutSection = () => {
           ))}
 
           <div className="w-full sm:w-auto text-center lg:text-left">
-            <PrimaryButton path={`#`} name={`Learn More`} />
+            <PrimaryButton path={`/about-us`} name={`Learn More`} />
           </div>
         </div>
       </div>

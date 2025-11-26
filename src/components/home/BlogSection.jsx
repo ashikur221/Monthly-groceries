@@ -2,12 +2,15 @@ import React from 'react';
 import LeafText from '../common/LeafText';
 import { Title18, Title48 } from '../common/Titlte';
 import { Calendar, User, ArrowRight } from 'lucide-react';
+import PrimaryButton from '../common/PrimaryButton';
+import { Link } from 'react-router-dom';
+import { ImageProvider } from '@/lib/ImageProvider';
 
 const BlogSection = () => {
     const blogPosts = [
         {
             id: 1,
-            image: 'https://images.unsplash.com/photo-1556910103-1c02745aae4d?w=800&h=600&fit=crop',
+            image: ImageProvider.article1,
             category: 'Grocery Tips',
             categoryColor: 'bg-orange-400',
             author: 'By Seiran Rahman',
@@ -18,7 +21,7 @@ const BlogSection = () => {
         },
         {
             id: 2,
-            image: 'https://images.unsplash.com/photo-1592921870789-04563d55041c?w=800&h=600&fit=crop',
+            image: ImageProvider.article2,
             category: 'Grocery Tips',
             categoryColor: 'bg-orange-400',
             author: 'By Nadia Karim',
@@ -29,7 +32,7 @@ const BlogSection = () => {
         },
         {
             id: 3,
-            image: 'https://images.unsplash.com/photo-1570913149827-d2ac84ab3f9a?w=800&h=600&fit=crop',
+            image: ImageProvider.article3,
             category: 'Grocery Tips',
             categoryColor: 'bg-orange-400',
             author: 'By Laila Chowdhury',
@@ -43,7 +46,7 @@ const BlogSection = () => {
         <div className='container mx-auto px-4'>
             <div className="flex flex-col lg:flex-row  justify-between items-start lg:items-center">
                 <div className="flex flex-col items-center lg:items-start text-center lg:text-start gap-3">
-                    <LeafText text={'News & Articles'} />
+                    <LeafText text={'Lastest Blogs'} />
                     <div className=" flex flex-col  gap-6">
                         <Title48>{"Fresh Reads for Smarter Shopping"}</Title48>
                         <Title18>
@@ -52,7 +55,7 @@ const BlogSection = () => {
                     </div>
                 </div>
                 <div className="">
-                    <p className="text-blue-500 underline">Discover More</p>
+                   <PrimaryButton path={`/blog`} name={`Discover More`} />
                 </div>
             </div>
 
@@ -108,13 +111,14 @@ const BlogSection = () => {
                                     </p>
 
                                     {/* Read More Link */}
-                                    <a
-                                        href={post.link}
+                                    <Link
+
+                                        to={`/blog/1`}
                                         className="inline-flex items-center gap-2 text-purple-600 font-semibold text-sm hover:gap-3 transition-all"
                                     >
                                         Read More
                                         <ArrowRight className="w-4 h-4" />
-                                    </a>
+                                    </Link>
                                 </div>
                             </div>
                         ))}

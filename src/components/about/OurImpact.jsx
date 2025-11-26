@@ -138,7 +138,7 @@ const OurImpact = () => {
                     ))}
 
                     <div className="w-full sm:w-auto text-center lg:text-left">
-                        <PrimaryButton path={`#`} name={`View Our Products`} />
+                        <PrimaryButton path={`/products`} name={`View Our Products`} />
                     </div>
                 </div>
             </div>

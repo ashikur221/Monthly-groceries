@@ -67,7 +67,7 @@ export const navIcons = [
     {
         id: 4,
         labal: Avataricon,
-        path: "/profile"
+        path: "/auth/sign-in"
     },
     {
         id: 5,
@@ -109,19 +109,19 @@ export const categories = [
   {
     id: 2,
     image: Category2,
-    title: "Bakery",
+    title: "Meat, Poultry & Seafood",
     total: 52,
   },
   {
     id: 3,
     image: Category3,
-    title: "Dairy & Eggs",
+    title: "Dairy & Refrigerated",
     total: 40,
   },
   {
     id: 4,
     image: Category4,
-    title: "Bread Ban",
+    title: "Dry Groceries / Pantry",
     total: 50,
   },
   {
@@ -133,7 +133,7 @@ export const categories = [
   {
     id: 6,
     image: Category6,
-    title: "Dry Fruits",
+    title: "Household & Personal Care",
     total: 60,
   },
 ];
