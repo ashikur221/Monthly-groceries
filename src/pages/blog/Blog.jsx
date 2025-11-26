@@ -96,7 +96,7 @@ const Blog = () => {
   ];
 
   return (
-    <div className="section-padding-x flex flex-col gap-[120px]">
+    <div className="section-padding-x flex flex-col gap-10 lg:gap-[120px]">
       <ScrollRestoration />
       <div className="">
         <div className='flex items-center gap-2 p-5 rounded-2xl bg-[#F0F1F1] '>
@@ -134,7 +134,7 @@ const Blog = () => {
             <div className="border-1 my-1"></div>
             <div className="space-y-5 py-4">
               <div
-                className="w-full dark:border-slate-700 border-gray-300 rounded-md flex flex-col md:flex-row md:items-center md:gap-[10px]">
+                className="w-full dark:border-slate-700 border-gray-300 rounded-md flex flex-col md:flex-row items-center gap-4 md:gap-[10px]">
                 <img alt="product/image" src={ImageProvider.recent1} className="w-[120px]" />
 
                 <div className="pb-4 md:pb-0">
@@ -149,7 +149,7 @@ const Blog = () => {
               </div>
 
               <div
-                className="w-full dark:border-slate-700 border-gray-300 rounded-md flex flex-col md:flex-row md:items-center md:gap-[10px]">
+                className="w-full dark:border-slate-700 border-gray-300 rounded-md flex flex-col md:flex-row items-center gap-4 md:gap-[10px]">
                 <img alt="product/image" src={ImageProvider.recent2} className="w-[120px]" />
 
                 <div className="pb-4 md:pb-0">
@@ -164,7 +164,7 @@ const Blog = () => {
               </div>
 
               <div
-                className="w-full dark:border-slate-700 border-gray-300 rounded-md flex flex-col md:flex-row md:items-center md:gap-[10px]">
+                className="w-full dark:border-slate-700 border-gray-300 rounded-md flex flex-col md:flex-row items-center gap-4 md:gap-[10px]">
                 <img alt="product/image" src={ImageProvider.recent3} className="w-[120px]" />
 
                 <div className="pb-4 md:pb-0">

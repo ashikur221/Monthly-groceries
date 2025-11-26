@@ -90,7 +90,7 @@ const AboutSection = () => {
         <div className="flex flex-col gap-6 lg:gap-9">
           <div className="flex flex-col items-center lg:items-start gap-3 text-center lg:text-left">
             <LeafText text={`About us`} />
-            <Title48 className="text-3xl md:text-4xl lg:text-5xl xl:text-6xl">
+            <Title48 className="text-3xl sm:text-4xl md:text-5xl">
               Fresh groceries delivered to your door — every month.
             </Title48>
           </div>

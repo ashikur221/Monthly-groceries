@@ -44,7 +44,7 @@ export default function HowShoppingWorksComponent() {
                     />
 
                     
-                    <div className="flex items-center justify-end gap-8 ">
+                    <div className="flex items-center justify-center lg:justify-end gap-8 ">
 
                         <Link to="#" className="text-purple-600 font-medium hover:text-purple-700 underline whitespace-nowrap">
                             Learn How It Works

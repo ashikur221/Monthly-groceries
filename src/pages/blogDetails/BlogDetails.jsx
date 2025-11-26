@@ -29,10 +29,10 @@ const BlogDetails = () => {
   }, []);
 
   return (
-    <div className="section-padding-x flex flex-col lg:gap-[120px]">
+    <div className="section-padding-x flex flex-col gap-5 lg:gap-[120px]">
       <ScrollRestoration />
       <div className="">
-        <div className='flex items-center gap-2 p-5 rounded-2xl bg-[#F0F1F1] '>
+        <div className='flex items-center text-sm lg:text-base gap-2 p-5 rounded-2xl bg-[#F0F1F1] '>
           <HomeIcon />
           |
           <p className="font-bold">Blog Details</p>
@@ -41,7 +41,7 @@ const BlogDetails = () => {
 
         </div>
       </div>
-      <div className='grid gap-20 lg:grid-cols-3'>
+      <div className='grid lg:gap-20 lg:grid-cols-3'>
         <div ref={CategoryRef} className="space-y-8">
           <div className="bg-[#F0F1F1] flex items-center p-5 rounded-2xl gap-2">
             <Search />
@@ -70,7 +70,7 @@ const BlogDetails = () => {
             <div className="border-1 my-1"></div>
             <div className="space-y-5 py-4">
               <div
-                className="w-full dark:border-slate-700 border-gray-300 rounded-md flex flex-col md:flex-row md:items-center md:gap-[10px]">
+                className="w-full dark:border-slate-700 border-gray-300 rounded-md flex flex-col md:flex-row items-center gap-4 md:gap-[10px]">
                 <img alt="product/image" src={ImageProvider.recent1} className="w-[120px]" />
 
                 <div className="pb-4 md:pb-0">
@@ -85,7 +85,7 @@ const BlogDetails = () => {
               </div>
 
               <div
-                className="w-full dark:border-slate-700 border-gray-300 rounded-md flex flex-col md:flex-row md:items-center md:gap-[10px]">
+                className="w-full dark:border-slate-700 border-gray-300 rounded-md flex flex-col md:flex-row items-center gap-4 md:gap-[10px]">
                 <img alt="product/image" src={ImageProvider.recent2} className="w-[120px]" />
 
                 <div className="pb-4 md:pb-0">
@@ -100,7 +100,7 @@ const BlogDetails = () => {
               </div>
 
               <div
-                className="w-full dark:border-slate-700 border-gray-300 rounded-md flex flex-col md:flex-row md:items-center md:gap-[10px]">
+                className="w-full dark:border-slate-700 border-gray-300 rounded-md flex flex-col md:flex-row items-center gap-4 md:gap-[10px]">
                 <img alt="product/image" src={ImageProvider.recent3} className="w-[120px]" />
 
                 <div className="pb-4 md:pb-0">
@@ -131,7 +131,7 @@ const BlogDetails = () => {
                   <p className="">
                     Learn how to store your groceries the smart way — save money and reduce waste.
                   </p>
-                  <div className="flex items-center gap-14 text-2xl mb-3">
+                  <div className="flex items-center lg:gap-14 text-sm lg:text-2xl mb-3">
                     <div className="flex items-center gap-1">
                       <User className="" />
                       <span>By: Sarah Rahman</span>
@@ -174,7 +174,7 @@ const BlogDetails = () => {
                 </div>
               </div>
               <div className="flex justify-between items-center border-t border-b border-gray-200 py-6">
-                <p className='text-3xl font-semibold'>Share this article:</p>
+                <p className='lg:text-3xl font-semibold'>Share this article:</p>
                 <div className="flex items-center gap-4">
                   <FaFacebook className='text-3xl text-purple-500' />
                   <FaXTwitter className='text-3xl text-purple-500' />

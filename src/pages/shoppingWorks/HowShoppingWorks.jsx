@@ -118,7 +118,7 @@ const HowShoppingWorks = () => {
   ];
 
   return (
-    <div className='flex flex-col gap-[120px]'>
+    <div className='flex flex-col gap-10 lg:gap-[120px]'>
       <ScrollRestoration />
       <div ref={BreadRef} className="section-padding-x">
         <div className='flex items-center gap-2 p-5 rounded-2xl bg-[#F0F1F1] '>
@@ -129,7 +129,7 @@ const HowShoppingWorks = () => {
       </div>
 
       <div ref={CustomerRef}>
-        <div className="section-padding-x">
+        <div className="section-padding-x mb-5">
           <HeadingSection
             labal={"Customers love"}
             title={"Why Customers Love Us"}

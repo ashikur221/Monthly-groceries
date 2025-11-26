@@ -41,8 +41,8 @@ const BlogSection = () => {
     ];
     return (
         <div className='container mx-auto px-4'>
-            <div className="flex flex-col lg:flex-row justify-between items-start lg:items-center">
-                <div className="">
+            <div className="flex flex-col lg:flex-row  justify-between items-start lg:items-center">
+                <div className="flex flex-col items-center lg:items-start text-center lg:text-start gap-3">
                     <LeafText text={'News & Articles'} />
                     <div className=" flex flex-col  gap-6">
                         <Title48>{"Fresh Reads for Smarter Shopping"}</Title48>

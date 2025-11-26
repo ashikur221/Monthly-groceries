@@ -14,8 +14,8 @@ const ClientDashboardLayout = () => {
         { path: "/dashboard/my-orders", label: "My Orders", icon: ShoppingBag },
         { path: "/dashboard/orders-history", label: "Order History", icon: Clock },
         { path: "/dashboard/manage-address", label: "Manage Address", icon: MapPin },
-        { path: "/dashboard/payment", label: "Payment Method", icon: CreditCard },
-        { path: "/dashboard/password", label: "Password Manager", icon: Lock },
+        { path: "/dashboard/payment-method", label: "Payment Method", icon: CreditCard },
+        { path: "/dashboard/password-manager", label: "Password Manager", icon: Lock },
     ];
 
     // Function to get breadcrumb text based on current path
@@ -67,7 +67,7 @@ const ClientDashboardLayout = () => {
                 </button>
 
                 {/* Main Layout Grid */}
-                <div className='grid gap-6 md:gap-10 lg:gap-20 lg:grid-cols-4'>
+                <div className='grid gap-6 md:gap-4 lg:gap-6 xlg:gap-10 lg:grid-cols-4'>
                     {/* Sidebar Navigation */}
                     <div className={`
                         lg:col-span-1 
@@ -86,7 +86,7 @@ const ClientDashboardLayout = () => {
                                             to={item.path}
                                             onClick={handleLinkClick}
                                             className={`
-                                                flex items-center gap-3 px-4 py-4 md:px-6 md:py-5 my-1 md:my-2 shadow-md font-semibold rounded-lg md:rounded-xl text-sm md:text-base lg:text-lg transition-all
+                                                flex items-center gap-3 px-4 py-4 md:px-6 md:py-5 my-1 md:my-2 shadow-md font-semibold rounded-lg md:rounded-xl text-sm md:text-md xlg:text-lg transition-all
                                                 ${active
                                                     ? 'bg-purple-50 text-purple-600 border-l-4 border-purple-600'
                                                     : 'text-gray-700 hover:bg-gray-50 border-l-4 border-transparent hover:border-gray-300'
@@ -107,7 +107,7 @@ const ClientDashboardLayout = () => {
                                         console.log("Logout clicked");
                                         setIsMobileMenuOpen(false);
                                     }}
-                                    className="flex items-center gap-3 font-semibold shadow-md rounded-lg md:rounded-xl my-1 md:my-2 px-4 py-4 md:px-6 md:py-5 text-sm md:text-base lg:text-lg text-gray-700 hover:bg-red-50 hover:text-red-600 border-l-4 border-transparent hover:border-red-600 transition-all border-t border-gray-100"
+                                    className="flex items-center gap-3 font-semibold shadow-md rounded-lg md:rounded-xl my-1 md:my-2 px-4 py-4 md:px-6 md:py-5 text-sm md:text-md xlg:text-lg text-gray-700 hover:bg-red-50 hover:text-red-600 border-l-4 border-transparent hover:border-red-600 transition-all border-t border-gray-100"
                                 >
                                     <LogOut className="w-4 h-4 md:w-5 md:h-5 flex-shrink-0" />
                                     <span>Logout</span>
