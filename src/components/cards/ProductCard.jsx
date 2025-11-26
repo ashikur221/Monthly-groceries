@@ -27,7 +27,7 @@ const ProductCard = ({ item }) => {
       </div>
 
       {/* Image */}
-      <div className="flex justify-center items-center p-10">
+      <div className="flex justify-center items-center xlg:p-10 p-4">
         <img
           src={item.image}
           alt="product"

@@ -8,6 +8,11 @@ import AdminLayout from "@/layout/AdminLayout";
 import ClientDashboardLayout from "@/layout/ClientDashboardLayout";
 import Layout from "@/layout/Layout";
 import About from "@/pages/about/About";
+import ForgotPassword from "@/pages/auth/ForgotPassword";
+import OtpForm from "@/pages/auth/OtpForm";
+import PasswordReset from "@/pages/auth/PasswordReset";
+import SignIn from "@/pages/auth/SignIn";
+import SignUp from "@/pages/auth/SignUp";
 import Blog from "@/pages/blog/Blog";
 import BlogDetails from "@/pages/blogDetails/BlogDetails";
 import Cart from "@/pages/cart/Cart";
@@ -77,6 +82,26 @@ const router = createBrowserRouter([
       {
         path: "/checkout",
         element: <CheckoutPage />,
+      },
+      {
+        path: "/auth/sign-in",
+        element: <SignIn/>,
+      },
+      {
+        path: "/auth/sign-up",
+        element: <SignUp/>,
+      },
+      {
+        path: "/auth/otp",
+        element: <OtpForm/>,
+      },
+      {
+        path: "/auth/forgot-password",
+        element: <ForgotPassword/>,
+      },
+      {
+        path: "/auth/password-reset",
+        element: <PasswordReset/>,
       },
     ],
   },

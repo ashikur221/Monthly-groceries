@@ -65,9 +65,9 @@ const ReviewList = () => {
     <div className="w-full ">
       <div className="">
         {/* Header */}
-        <div className="flex justify-between items-center mb-8">
+        <div className="flex md:justify-between md:flex-row flex-col gap-4 md:items-center items-start lg:mb-8 mb-4">
           <div>
-            <h1 className="text-2xl font-semibold mb-2">Review List</h1>
+            <h1 className="lg:text-2xl text-lg font-semibold mb-2">Review List</h1>
             <p className="text-sm text-gray-600">Showing 1/12 Of 1122 Result</p>
           </div>
           <div className="flex items-center gap-2">
@@ -80,9 +80,9 @@ const ReviewList = () => {
         </div>
 
         {/* Reviews Container */}
-        <div className="space-y-6">
+        <div className="md:space-y-6 space-y-3">
           {reviews.map((review) => (
-            <div key={review.id} className="bg-white rounded-lg p-6 shadow-sm">
+            <div key={review.id} className="bg-white rounded-lg lg:p-6 p-4 shadow-sm">
               {/* User Info */}
               <div className="flex items-start justify-between mb-4">
                 <div className="flex items-center gap-4">

@@ -13,14 +13,14 @@ const ProductTabSection = () => {
   ];
 
   return (
-    <div className="w-full  p-6 bg-white">
+    <div className="w-full  bg-white">
       {/* Tab Navigation */}
-      <div className="flex justify-center items-center border-b border-gray-200">
+      <div className="flex md:justify-center md:items-center items-start flex-wrap border-b border-gray-200">
         {tabs.map((tab) => (
           <button
             key={tab.id}
             onClick={() => setActiveTab(tab.id)}
-            className={`px-6 py-3 text-[24px] font-semibold transition-colors ${
+            className={`lg:px-6 px-4 py-3 xlg:text-[24px] md:text-lg text-base font-semibold transition-colors ${
               activeTab === tab.id
                 ? "text-purple-600 border-b-2 border-purple-600"
                 : "text-gray-600 hover:text-gray-900"

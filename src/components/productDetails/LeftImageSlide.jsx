@@ -8,13 +8,13 @@ const LeftImageSlide = () => {
 
   const [mainImage, setMainImage] = useState(images[0] || "");
   return (
-    <div className="flex flex-col items-center space-y-4">
+    <div className="flex flex-col items-center lg:space-y-4 space-y-2.5">
       {/* Main Image */}
       <div className="w-full  relative ">
         <img
           alt="Main Product Image"
           src={mainImage}
-          className="object-cover w-full h-auto rounded-lg"
+          className="object-cover w-full xmd:h-auto h-[300px] rounded-lg"
         />
       </div>
 

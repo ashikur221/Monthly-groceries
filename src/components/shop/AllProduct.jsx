@@ -17,10 +17,10 @@ const AllProduct = () => {
 
   const [page, setPage] = useState(1);
   return (
-    <div className=" flex flex-col gap-[60px] section-padding-x">
+    <div className=" flex flex-col lg:gap-[60px] sm:gap-8 gap-6 section-padding-x">
       <Title48 className={`font-bold! text-center`}>All Products</Title48>
 
-      <div className=" flex items-center gap-6 w-full justify-between">
+      <div className=" flex items-center lg:gap-6 gap-2.5 w-full justify-between">
         <Title20 className={`text-[#1F242F]! font-medium`}>
           Showing 1/12 of 1122 result
         </Title20>
