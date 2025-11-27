@@ -40,9 +40,9 @@ const Footer = () => {
         <div className="flex flex-wrap justify-between w-full  gap-5">
           {linkSections.map((section, index) => (
             <div key={index}>
-              <h3 className="font-semibold text-base text-gray-900 md:mb-5 mb-2">{section.title}</h3>
+              <h3 className="font-semibold text-base text-gray-900 md:mb-5 mb-2">{section?.title}</h3>
               <ul className="text-sm space-y-3">
-                {section.links.map((link, i) => (
+                {section?.links.map((link, i) => (
                   <li key={i}>
                     <a href="#" className="hover:underline transition">{link}</a>
                   </li>
