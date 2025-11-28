@@ -4,6 +4,8 @@ import logo from "@/assets/images/logo.png";
 import { navIcons, navLinks } from "@/utils/data";
 import PrimaryButton from "@/components/common/PrimaryButton";
 import { ImageProvider } from "@/lib/ImageProvider";
+import { LanguageIcon } from "@/components/common/CustomIcons";
+import LanguageArea from "./LanguageArea";
 
 const Navbar = () => {
   const [scrolled, setScrolled] = useState(false);
@@ -84,6 +86,8 @@ const Navbar = () => {
                 <item.labal className="text-sm xl:text-base" />
               </Link>
             ))}
+
+            <LanguageArea/>
           </div>
           <div className="hidden xl:block">
             <PrimaryButton path={`#`} name={`Start Your Monthly Basket`} />
