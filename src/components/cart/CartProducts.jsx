@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Trash2, Plus, Minus } from 'lucide-react';
+import { Link } from 'react-router-dom';
 
 const CartProducts = () => {
   const [cartItems, setCartItems] = useState([
@@ -211,11 +212,12 @@ const CartProducts = () => {
             </div>
 
             {/* Checkout Button */}
-            <button
-              className="w-full py-3 bg-primaryColor hover:opacity-90 text-white font-semibold rounded-lg transition"
+            <Link
+            to={`/checkout`}
+              className="w-full py-3 px-4 text-center flex justify-center items-center  bg-primaryColor hover:opacity-90 text-white font-semibold rounded-lg transition"
             >
               Proceed Checkout
-            </button>
+            </Link>
           </div>
         </div>
       </div>

@@ -57,7 +57,7 @@ export const navIcons = [
     {
         id: 2,
         labal: LoveIcon,
-        path: "/favourite"
+        path: "/wishlist"
     },
     {
         id: 3,
