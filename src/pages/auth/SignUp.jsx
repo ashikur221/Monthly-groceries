@@ -114,7 +114,7 @@ const SignUp = () => {
             </div>
 
             <p className="text-center text-[#5A5C5F] text-base">
-              Already have an account? <Link to="/sign-in">Sign In.</Link>
+              Already have an account? <Link to="/auth/sign-in">Sign In.</Link>
             </p>
           </form>
         </div>
