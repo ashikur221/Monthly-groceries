@@ -69,11 +69,7 @@ export const navIcons = [
         labal: Avataricon,
         path: "/auth/sign-in"
     },
-    {
-        id: 5,
-        labal: LanguageIcon,
-        path: "/"
-    },
+
   ]
 
 export const heroIcons = [
