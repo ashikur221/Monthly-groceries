@@ -44,9 +44,9 @@ const BlogSection = () => {
     ];
     return (
         <div className='container mx-auto px-4'>
-            <div className="flex flex-col lg:flex-row  justify-between items-start lg:items-center">
+            <div className="flex flex-col lg:flex-row  justify-between gap-5 items-center">
                 <div className="flex flex-col items-center lg:items-start text-center lg:text-start gap-3">
-                    <LeafText text={'Lastest Blogs'} />
+                    <LeafText text={'Latest Blogs'} />
                     <div className=" flex flex-col  gap-6">
                         <Title48>{"Fresh Reads for Smarter Shopping"}</Title48>
                         <Title18>
@@ -54,7 +54,7 @@ const BlogSection = () => {
                         </Title18>
                     </div>
                 </div>
-                <div className="">
+                <div className=" "> 
                    <PrimaryButton path={`/blog`} name={`Discover More`} />
                 </div>
             </div>

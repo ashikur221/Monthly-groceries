@@ -64,8 +64,6 @@ export default function TestimonialSlider() {
         <div className=" bg-gray-50 py-16 px-4 overflow-hidden">
             <div className="">
                 {/* Header */}
-
-
                 <HeadingSection
                     labal={`Testimonials`}
                     title={`What Our Customers Say`}
@@ -172,7 +170,8 @@ export default function TestimonialSlider() {
                     width: 32px !important;
                     border-radius: 4px !important;
                 }
-            `}</style>
+            `}
+            </style>
         </div>
     );
 }

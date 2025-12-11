@@ -10,6 +10,7 @@ import React, { useEffect, useRef } from "react";
 import { ScrollRestoration } from "react-router-dom";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/all";
+import ShoppingWorkMobile from "@/components/home/ShoppingWorkMobile";
 
 
 const Home = () => {
@@ -106,6 +107,7 @@ const Home = () => {
       <div className="" ref={WorkRef}>
         <HowShoppingWorksComponent />
       </div>
+     
 
       <QualitySection />
       <div className="" ref={TestimonialRef}>

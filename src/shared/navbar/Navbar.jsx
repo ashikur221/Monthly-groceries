@@ -45,18 +45,18 @@ const Navbar = () => {
           <img
             src={ImageProvider.NavLogo}
             alt="Logo"
-            className="rounded-[16px] object-cover w-10 h-10 sm:w-12 sm:h-12 lg:w-auto lg:h-auto"
+            className="rounded-[16px] object-cover w-24 h-8  lg:w-auto lg:h-auto"
           />
         </Link>
 
         {/* Desktop Nav Links */}
-        <nav className="hidden lg:flex items-center gap-8 xl:gap-10">
+        <nav className="hidden lg:flex items-center gap-2 xlg:gap-10">
           {navLinks?.map((item, index) => (
             <NavLink
               key={index}
               to={item.path}
               className={({ isActive }) =>
-                `text-base xl:text-lg font-medium transition-colors duration-300 ${
+                `text-xs xlg:text-lg font-medium transition-colors duration-300 ${
                   isActive
                     ? "text-primaryColor"
                     : scrolled 
@@ -77,7 +77,7 @@ const Navbar = () => {
               <Link
                 to={item.path}
                 key={index}
-                className={`w-10 h-10 xl:w-[42px] xl:h-[42px] border rounded-full flex justify-center items-center text-black hover:bg-primaryColor hover:text-white transition-all duration-300 cursor-pointer ${
+                className={`w-8 h-8 xl:w-[42px] xl:h-[42px] border rounded-full flex justify-center items-center text-black hover:bg-primaryColor hover:text-white transition-all duration-300 cursor-pointer ${
                   scrolled 
                     ? "border-secondaryColor text-gray-700" 
                     : "border-black/30 text-black "
@@ -89,7 +89,7 @@ const Navbar = () => {
 
             <LanguageArea/>
           </div>
-          <div className="hidden xl:block">
+          <div className="">
             <PrimaryButton path={`#`} name={`Start Your Monthly Basket`} />
           </div>
         </div>

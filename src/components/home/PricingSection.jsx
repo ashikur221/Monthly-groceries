@@ -6,6 +6,7 @@ import { MdOutlineDone } from "react-icons/md";
 import { RxCross1 } from "react-icons/rx";
 import HeadingSection from "../common/HeadingSection";
 import { ShoppingCart, Package, Check } from 'lucide-react';
+import PricingSectionMobile from "./PricingSectionMobile";
 
 const PricingSection = () => {
     const [isMonthly, setIsMonthly] = useState(false)
@@ -103,7 +104,7 @@ const PricingSection = () => {
             </div>
 
             {/*  pricing cards  */}
-            <div className=" py-16 px-4">
+            <div className=" py-16 px-4 hidden md:block">
                 <div className="max-w-7xl mx-auto">
                     {/* Plans Grid */}
                     <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 items-center">
@@ -217,6 +218,11 @@ const PricingSection = () => {
                         })}
                     </div>
                 </div>
+            </div>
+
+            {/* Mobile pricing cards  */}
+            <div className="md:hidden">
+                <PricingSectionMobile />
             </div>
         </section>
     );

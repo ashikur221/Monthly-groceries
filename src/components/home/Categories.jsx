@@ -23,7 +23,7 @@ const Categories = () => {
         <div className="flex justify-center lg:justify-end items-end">
           <Link
             to={`/products`}
-            className="text-primaryColor font-medium underline text-lg"
+            className="bg-primaryColor font-medium text-white py-3 px-6 rounded-full text-lg"
           >
             View All Product
           </Link>
