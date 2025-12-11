@@ -29,7 +29,6 @@ import WishList from "@/pages/wishlist/WishList";
 import { createBrowserRouter } from "react-router-dom";
 
 const router = createBrowserRouter([
-
   // frontline pages routes
   {
     path: "/",

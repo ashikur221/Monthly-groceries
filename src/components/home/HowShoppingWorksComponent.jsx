@@ -2,6 +2,7 @@ import React from 'react';
 import { ShoppingCart, ListChecks, Calendar, Truck } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import HeadingSection from '../common/HeadingSection';
+import ShoppingWorkMobile from './ShoppingWorkMobile';
 
 export default function HowShoppingWorksComponent() {
     const steps = [
@@ -43,17 +44,17 @@ export default function HowShoppingWorksComponent() {
                         text={`Your grocery shopping made simple — just follow these easy steps.`}
                     />
 
-                    
+
                     <div className="flex items-center justify-center lg:justify-end gap-8 ">
 
-                        <Link to="#" className="text-purple-600 font-medium hover:text-purple-700 underline whitespace-nowrap">
+                        <Link to="#" className="bg-primaryColor font-medium text-white py-3 px-6 rounded-full text-lg">
                             Learn How It Works
                         </Link>
                     </div>
                 </div>
 
                 {/* Steps Grid */}
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 relative">
+                <div className="hidden md:grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 relative">
                     {/* Connecting Line - Desktop only */}
                     <div className="hidden lg:block absolute top-12 left-1/2 transform -translate-x-1/2 w-3/4 h-0.5 bg-purple-200 -z-10"></div>
 
@@ -88,6 +89,10 @@ export default function HowShoppingWorksComponent() {
                             </div>
                         );
                     })}
+                </div>
+
+                <div className="md:hidden">
+                    <ShoppingWorkMobile />
                 </div>
             </div>
         </div>

@@ -41,84 +41,88 @@ const BlogDetails = () => {
 
         </div>
       </div>
-      <div className='grid lg:gap-20 lg:grid-cols-3'>
-        <div ref={CategoryRef} className="space-y-8">
-          <div className="bg-[#F0F1F1] flex items-center p-5 rounded-2xl gap-2">
-            <Search />
-            <input type="text" placeholder='Enter Keyword' className='w-full bg-[#F0F1F1] outline-none' />
-          </div>
-
-          <div className="">
-            <p className="lg:text-2xl font-semibold">Categories</p>
-            <div className="border-1 my-1"></div>
-            <ul className="flex flex-col gap-3 mt-4 text-base  text-gray-600 list-disc list-inside ">
-              <li className="cursor-pointer hover:text-purple-600 transition-colors">Grocery Tips (12)</li>
-              <li className="cursor-pointer hover:text-purple-600 transition-colors">Healthy Eating (12)</li>
-              <li className="cursor-pointer hover:text-purple-600 transition-colors">Recipes (12)</li>
-              <li className="cursor-pointer hover:text-purple-600 transition-colors">Sustainability (12)</li>
-              <li className="cursor-pointer hover:text-purple-600 transition-colors">Product Reviews (12)</li>
-              <li className="cursor-pointer hover:text-purple-600 transition-colors">Grocery Tips (12)</li>
-              <li className="cursor-pointer hover:text-purple-600 transition-colors">Healthy Eating (12)</li>
-              <li className="cursor-pointer hover:text-purple-600 transition-colors">Recipes (12)</li>
-              <li className="cursor-pointer hover:text-purple-600 transition-colors">Sustainability (12)</li>
-              <li className="cursor-pointer hover:text-purple-600 transition-colors">Product Reviews (12)</li>
-            </ul>
-          </div>
-
-          <div className="">
-            <p className="lg:text-2xl font-semibold">Recent Posts</p>
-            <div className="border-1 my-1"></div>
-            <div className="space-y-5 py-4">
-              <div
-                className="w-full dark:border-slate-700 border-gray-300 rounded-md flex flex-col md:flex-row items-center gap-4 md:gap-[10px]">
-                <img alt="product/image" src={ImageProvider.recent1} className="w-[120px]" />
-
-                <div className="pb-4 md:pb-0">
-                  <div className="flex">
-                    <Calendar className="w-4 h-4 mr-2 text-gray-500" />
-                    <p className="text-sm text-gray-500">Oct 15, 2025</p>
-                  </div>
-                  <h3 className="text-[1.1rem] dark:text-[#abc2d3] font-medium line-clamp-2">
-                    Fresh Starts: How to Eat Seasonal Every Month
-                  </h3>
-                </div>
+      <div className='grid gap-10 lg:gap-20 lg:grid-cols-3'>
+        <div ref={CategoryRef} className="space-y-8 order-2 lg:order-1">
+          <div className="flex flex-col-reverse lg:flex-col gap-8">
+            <div className="space-y-8">
+              <div className="bg-[#F0F1F1] flex items-center p-5 rounded-2xl gap-2">
+                <Search />
+                <input type="text" placeholder='Enter Keyword' className='w-full bg-[#F0F1F1] outline-none' />
               </div>
 
-              <div
-                className="w-full dark:border-slate-700 border-gray-300 rounded-md flex flex-col md:flex-row items-center gap-4 md:gap-[10px]">
-                <img alt="product/image" src={ImageProvider.recent2} className="w-[120px]" />
-
-                <div className="pb-4 md:pb-0">
-                  <div className="flex">
-                    <Calendar className="w-4 h-4 mr-2 text-gray-500" />
-                    <p className="text-sm text-gray-500">Oct 15, 2025</p>
-                  </div>
-                  <h3 className="text-[1.1rem] dark:text-[#abc2d3] font-medium line-clamp-2">
-                    The Hidden Benefits of Buying Local Produce
-                  </h3>
-                </div>
+              <div className="">
+                <p className="lg:text-2xl font-semibold">Categories</p>
+                <div className="border-1 my-1"></div>
+                <ul className="flex flex-col gap-3 mt-4 text-base  text-gray-600 list-disc list-inside ">
+                  <li className="cursor-pointer hover:text-purple-600 transition-colors">Grocery Tips (12)</li>
+                  <li className="cursor-pointer hover:text-purple-600 transition-colors">Healthy Eating (12)</li>
+                  <li className="cursor-pointer hover:text-purple-600 transition-colors">Recipes (12)</li>
+                  <li className="cursor-pointer hover:text-purple-600 transition-colors">Sustainability (12)</li>
+                  <li className="cursor-pointer hover:text-purple-600 transition-colors">Product Reviews (12)</li>
+                  <li className="cursor-pointer hover:text-purple-600 transition-colors">Grocery Tips (12)</li>
+                  <li className="cursor-pointer hover:text-purple-600 transition-colors">Healthy Eating (12)</li>
+                  <li className="cursor-pointer hover:text-purple-600 transition-colors">Recipes (12)</li>
+                  <li className="cursor-pointer hover:text-purple-600 transition-colors">Sustainability (12)</li>
+                  <li className="cursor-pointer hover:text-purple-600 transition-colors">Product Reviews (12)</li>
+                </ul>
               </div>
 
-              <div
-                className="w-full dark:border-slate-700 border-gray-300 rounded-md flex flex-col md:flex-row items-center gap-4 md:gap-[10px]">
-                <img alt="product/image" src={ImageProvider.recent3} className="w-[120px]" />
+            </div>
+            <div className="">
+              <p className="lg:text-2xl font-semibold">Recent Posts</p>
+              <div className="border-1 my-1"></div>
+              <div className="space-y-5 py-4">
+                <div
+                  className="w-full dark:border-slate-700 border-gray-300 rounded-md flex flex-col md:flex-row items-center gap-4 md:gap-[10px]">
+                  <img alt="product/image" src={ImageProvider.recent1} className="w-[120px]" />
 
-                <div className="pb-4 md:pb-0">
-                  <div className="flex">
-                    <Calendar className="w-4 h-4 mr-2 text-gray-500" />
-                    <p className="text-sm text-gray-500">Oct 15, 2025</p>
+                  <div className="pb-4 md:pb-0">
+                    <div className="flex">
+                      <Calendar className="w-4 h-4 mr-2 text-gray-500" />
+                      <p className="text-sm text-gray-500">Oct 15, 2025</p>
+                    </div>
+                    <h3 className="text-[1.1rem] dark:text-[#abc2d3] font-medium line-clamp-2">
+                      Fresh Starts: How to Eat Seasonal Every Month
+                    </h3>
                   </div>
-                  <h3 className="text-[1.1rem] dark:text-[#abc2d3] font-medium line-clamp-2">
-                    Zero-Waste Kitchen Tips That Actually Work
-                  </h3>
                 </div>
-              </div>
 
+                <div
+                  className="w-full dark:border-slate-700 border-gray-300 rounded-md flex flex-col md:flex-row items-center gap-4 md:gap-[10px]">
+                  <img alt="product/image" src={ImageProvider.recent2} className="w-[120px]" />
+
+                  <div className="pb-4 md:pb-0">
+                    <div className="flex">
+                      <Calendar className="w-4 h-4 mr-2 text-gray-500" />
+                      <p className="text-sm text-gray-500">Oct 15, 2025</p>
+                    </div>
+                    <h3 className="text-[1.1rem] dark:text-[#abc2d3] font-medium line-clamp-2">
+                      The Hidden Benefits of Buying Local Produce
+                    </h3>
+                  </div>
+                </div>
+
+                <div
+                  className="w-full dark:border-slate-700 border-gray-300 rounded-md flex flex-col md:flex-row items-center gap-4 md:gap-[10px]">
+                  <img alt="product/image" src={ImageProvider.recent3} className="w-[120px]" />
+
+                  <div className="pb-4 md:pb-0">
+                    <div className="flex">
+                      <Calendar className="w-4 h-4 mr-2 text-gray-500" />
+                      <p className="text-sm text-gray-500">Oct 15, 2025</p>
+                    </div>
+                    <h3 className="text-[1.1rem] dark:text-[#abc2d3] font-medium line-clamp-2">
+                      Zero-Waste Kitchen Tips That Actually Work
+                    </h3>
+                  </div>
+                </div>
+
+              </div>
             </div>
           </div>
         </div>
 
-        <div ref={BlogRef} className="lg:col-span-2">
+        <div ref={BlogRef} className="lg:col-span-2 order-1 lg:order-2">
           <div className="">
             {/* Blog Cards Grid */}
             <div className="grid grid-cols-1  gap-6">
